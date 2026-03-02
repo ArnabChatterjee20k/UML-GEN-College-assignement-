@@ -1,0 +1,46 @@
+1. Introduction
+
+This document specifies the requirements for the Online Library Management System (OLMS).
+The system allows users to register, search for books, borrow and return books, and for librarians to manage the catalog and user accounts.
+
+2. Actors
+
+- User: A registered member who can search, borrow and return books.
+- Librarian: An administrator who manages books and user accounts.
+- Guest: An unregistered visitor who can only search for books.
+
+3. Functional Requirements
+
+3.1 User Registration and Authentication
+
+- The system shall allow a Guest to create a User account using email, password, and full name.
+- The system shall allow a User to log in using email and password.
+- The system shall allow a User to reset their password via a password reset link.
+
+3.2 Book Search
+
+- The system shall allow a Guest or User to search for Books by title, author, ISBN, or category.
+- The system shall display a list of matching Books with title, author, availability status, and location.
+- The system shall allow a User to view the details of a Book.
+
+3.3 Borrowing and Returning Books
+
+- The system shall allow a User to borrow a Book if the Book is available.
+- The system shall record a Loan when a User borrows a Book.
+- The system shall prevent a User from borrowing more than 5 Books at the same time.
+- The system shall allow a User to return a Book and mark the corresponding Loan as closed.
+- The system shall calculate overdue status when the User returns a Book after the due date.
+
+3.4 Librarian Management
+
+- The system shall allow a Librarian to add a new Book to the catalog.
+- The system shall allow a Librarian to update Book information (title, author, category, location).
+- The system shall allow a Librarian to remove a Book from the catalog.
+- The system shall allow a Librarian to view all active Loans.
+- The system shall allow a Librarian to block a User account.
+
+4. Non-Functional Notes
+
+- A PremiumUser is a type of User who may borrow up to 10 Books at the same time.
+- A PremiumUser has priority access to newly added Books.
+- The system shall log all Librarian actions for auditing purposes.
